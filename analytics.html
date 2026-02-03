@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - A&R Discovery Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🎵</span>
+                <span class="brand-name">A&R Discovery</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="analytics.html" class="active">Analytics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+<!-- Analytics Content -->
+<div class="page-container">
+    <div class="page-header">
+        <h1>Platform Analytics</h1>
+        <p>Insights and trends across our artist database</p>
+    </div>
+
+    <!-- Analytics Grid -->
+    <div class="analytics-grid">
+        <!-- Top Genres -->
+        <div class="analytics-card">
+            <h3>Top Genres by Growth</h3>
+            <div class="chart-placeholder">
+                <div class="genre-bar">
+                    <span class="genre-name">Afrobeats</span>
+                    <div class="bar" style="width: 85%">
+                        <span class="bar-value">85%</span>
+                    </div>
+                </div>
+                <div class="genre-bar">
+                    <span class="genre-name">Amapiano</span>
+                    <div class="bar" style="width: 72%">
+                        <span class="bar-value">72%</span>
+                    </div>
+                </div>
+                <div class="genre-bar">
+                    <span class="genre-name">Afro-Pop</span>
+                    <div class="bar" style="width: 68%">
+                        <span class="bar-value">68%</span>
+                    </div>
+                </div>
+                <div class="genre-bar">
+                    <span class="genre-name">Hip-Hop</span>
+                    <div class="bar" style="width: 54%">
+                        <span class="bar-value">54%</span>
+                    </div>
+                </div>
+                <div class="genre-bar">
+                    <span class="genre-name">Gospel</span>
+                    <div class="bar" style="width: 48%">
+                        <span class="bar-value">48%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Regional Breakdown -->
+        <div class="analytics-card">
+            <h3>Artists by Region</h3>
+            <div class="chart-placeholder">
+                <div class="region-stat">
+                    <div class="region-info">
+                        <span class="region-flag">🇳🇬</span>
+                        <span class="region-name">Nigeria</span>
+                    </div>
+                    <span class="region-count">156 artists</span>
+                </div>
+                <div class="region-stat">
+                    <div class="region-info">
+                        <span class="region-flag">🇿🇦</span>
+                        <span class="region-name">South Africa</span>
+                    </div>
+                    <span class="region-count">98 artists</span>
+                </div>
+                <div class="region-stat">
+                    <div class="region-info">
+                        <span class="region-flag">🇰🇪</span>
+                        <span class="region-name">Kenya</span>
+                    </div>
+                    <span class="region-count">87 artists</span>
+                </div>
+                <div class="region-stat">
+                    <div class="region-info">
+                        <span class="region-flag">🇬🇭</span>
+                        <span class="region-name">Ghana</span>
+                    </div>
+                    <span class="region-count">76 artists</span>
+                </div>
+                <div class="region-stat">
+                    <div class="region-info">
+                        <span class="region-flag">🇺🇬</span>
+                        <span class="region-name">Uganda</span>
+                    </div>
+                    <span class="region-count">83 artists</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platform Performance -->
+        <div class="analytics-card full-width">
+            <h3>Average Growth by Platform</h3>
+            <div class="platform-stats">
+                <div class="platform-card">
+                    <div class="platform-icon">🎵</div>
+                    <div class="platform-info">
+                        <h4>Spotify</h4>
+                        <div class="platform-metric">
+                            <span class="metric-value">+64%</span>
+                            <span class="metric-label">Avg Growth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-icon">📱</div>
+                    <div class="platform-info">
+                        <h4>TikTok</h4>
+                        <div class="platform-metric">
+                            <span class="metric-value">+158%</span>
+                            <span class="metric-label">Avg Growth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-icon">▶️</div>
+                    <div class="platform-info">
+                        <h4>YouTube</h4>
+                        <div class="platform-metric">
+                            <span class="metric-value">+44%</span>
+                            <span class="metric-label">Avg Growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trending Now -->
+        <div class="analytics-card full-width">
+            <h3>🔥 Trending This Week</h3>
+            <div class="trending-list">
+                <div class="trending-item">
+                    <span class="trending-rank">#1</span>
+                    <div class="trending-info">
+                        <span class="trending-name">Melodia</span>
+                        <span class="trending-genre">Afro-Pop • Uganda</span>
+                    </div>
+                    <span class="trending-growth">+310% TikTok</span>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-rank">#2</span>
+                    <div class="trending-info">
+                        <span class="trending-name">Amara Soul</span>
+                        <span class="trending-genre">Afrobeats • Nigeria</span>
+                    </div>
+                    <span class="trending-growth">+220% TikTok</span>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-rank">#3</span>
+                    <div class="trending-info">
+                        <span class="trending-name">DJ Kwame</span>
+                        <span class="trending-genre">Amapiano • South Africa</span>
+                    </div>
+                    <span class="trending-growth">+150% TikTok</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-icon">🎵</span>
+                <span>A&R Discovery Tool</span>
+            </div>
+            <p>&copy; 2025 A&R Discovery. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html>
